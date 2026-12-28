@@ -67,12 +67,24 @@ h1{font-size:clamp(32px,4.8vw,50px);line-height:1.12;max-width:21ch;letter-spaci
 
 <style>
 .shot{background:var(--panel);padding:clamp(16px,4vw,48px);padding-bottom:0;margin:32px 0 0;overflow:hidden}.shot img{border-radius:8px 8px 0 0;box-shadow:0 2px 24px #0002}
-.case{margin-top:40px}.case+.case{margin-top:28px;padding-top:28px;border-top:1px solid var(--line)}
+.proj{font-size:23px;margin-top:28px}.next{margin-top:clamp(56px,7vw,88px);padding-top:40px;border-top:2px solid var(--ink)}.case{margin-top:40px}.case+.case{margin-top:28px;padding-top:28px;border-top:1px solid var(--line)}
 .steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 40px}.steps b{display:block;font-weight:600}
 @media(max-width:560px){.steps{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section id="work"><h2>Selected Work: BD Command Center</h2>
-<p style="margin-top:12px">A web platform for federal contract capture, from finding an opportunity through submitting the proposal. It replaced a set of Excel workbooks and Access databases at Edgewater.</p>
+<section id="work"><h2>Selected Work</h2>
+<h3 class="proj">Last Energy Corporate Development CRM</h3>
+<p style="margin-top:8px">A CRM built around how the corporate development team tracks counterparties, from first outreach through NDA and site screening.</p>
+<figure><div class="shot"><img src="crm.jpg" width="1600" height="925" alt="CRM dashboard with outreach totals, a week over week chart and an outreach funnel"></div><figcaption>Dashboard from the public version, shown with fictional companies and activity</figcaption></figure>
+<div class="row case"><h3>Problem</h3><p>Outreach lived in a shared Excel workbook, separate from the emails and meetings behind it. Keeping it current meant entering the same information twice.</p></div>
+<div class="row case"><h3>Approach</h3><ol class="steps">
+<li><b>Track</b>Every counterparty has a stage, a lead, a next step and a due date.</li>
+<li><b>Capture</b>Emails wait in a staging area, then become logged activity once someone approves them.</li>
+<li><b>Measure</b>A dashboard shows weekly outreach, the funnel and overdue follow-ups.</li>
+<li><b>Transfer</b>Existing workbooks import with a review step and export back to the same Excel layout.</li></ol></div>
+<div class="row case"><h3>Judgment Calls</h3><p>The site mirrors the workbook the team already knew, so the process stays familiar. Access is by invitation, with separate viewer, contributor and administrator roles.</p></div>
+<div class="row case"><h3>Scope</h3><p>Built November to December 2026 with Django, React, TypeScript and PostgreSQL, and packaged to run on Google Cloud. Automated tests run on every change. <a href="https://github.com/jspires-lastenergy/CRM-Public">View the public code</a>, which has company details removed.</p></div>
+<h3 class="proj next">BD Command Center</h3>
+<p style="margin-top:8px">A web platform for federal contract capture, from finding an opportunity through submitting the proposal. It replaced a set of Excel workbooks and Access databases at Edgewater.</p>
 <figure><div class="shot"><img src="bd-home.jpg" width="1600" height="1000" alt="BD Command Center home screen showing inbox counts, assigned tasks and tracked opportunities"></div><figcaption>Home screen, shown with demonstration data</figcaption></figure>
 <div class="row case"><h3>Problem</h3><p>Opportunities were scattered across more than 15 federal and national laboratory procurement sites. Finding them, screening them and tracking the pursuits was manual work spread over disconnected files.</p></div>
 <div class="row case"><h3>Approach</h3><ol class="steps">

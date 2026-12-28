@@ -35,7 +35,7 @@ section{padding-block:clamp(48px,6vw,80px);border-top:1px solid var(--line)}
 <style>
 nav{display:flex;flex-wrap:wrap;gap:0 28px;padding-block:20px}nav b{font-weight:600;margin-right:auto;padding-block:10px}
 nav a{color:var(--ink);text-decoration:none;padding-block:10px}nav a:hover{text-decoration:underline}
-.hero{padding-block:clamp(48px,7vw,96px)}
+.hero{padding-block:clamp(40px,6vw,84px);display:grid;grid-template-columns:minmax(0,1fr) clamp(180px,23vw,250px);gap:32px clamp(32px,6vw,80px);align-items:center}.me{order:2;border-radius:8px}@media(max-width:640px){.hero{grid-template-columns:minmax(0,1fr)}.me{order:0;width:128px}}
 h1{font-size:clamp(32px,4.8vw,50px);line-height:1.12;max-width:21ch;letter-spacing:-.022em}
 .hero p{font-size:20px;line-height:1.5;color:var(--soft);margin-top:24px;max-width:58ch}
 .facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 48px;margin:0 0 clamp(48px,6vw,80px)}
@@ -44,8 +44,8 @@ h1{font-size:clamp(32px,4.8vw,50px);line-height:1.12;max-width:21ch;letter-spaci
 </style>
 <header class="in">
 <nav aria-label="Main"><b>Jackson Spires</b><a href="#experience">Experience</a><a href="#work">Selected Work</a><a href="#projects">Projects</a><a href="https://www.linkedin.com/in/jackson-spires-/">LinkedIn</a></nav>
-<div class="hero"><h1>Corporate Development in Nuclear Energy, Backed by Software I Build</h1>
-<p>I'm a mechanical engineer at Last Energy, working on financial modeling, market analysis and deployment strategy for small modular reactors. Before that I won federal nuclear work, and built the system our team used to pursue it.</p></div>
+<div class="hero"><img class="me" src="jackson-spires.jpg" width="512" height="512" alt="Jackson Spires"><div><h1>Corporate Development in Nuclear Energy, Backed by Software I Build</h1>
+<p>I'm a mechanical engineer at Last Energy, working on financial modeling, market analysis and deployment strategy for small modular reactors. Before that I won federal nuclear work, and built the system our team used to pursue it.</p></div></div>
 <dl class="facts">
 <div><dt>$25M+</dt><dd>in DOE and DoD construction awards won, across four contracts</dd></div>
 <div><dt>$5B</dt><dd>nuclear waste storage feasibility study, as main point of contact and financial modeler</dd></div>

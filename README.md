@@ -1,2 +1,3 @@
-# portfolio
-Source for jacksonspires.com
+# jacksonspires.com
+
+Source for my personal website.

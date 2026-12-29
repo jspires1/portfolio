@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Nuclear Tracker | Jackson Spires</title>
+<title>The Nuclear Ledger | Jackson Spires</title>
 <meta name="description" content="99 reactor companies, their designs and their deals, each with a public source.">
 <link rel="canonical" href="https://jacksonspires.com/nuclear/">
 <link rel="icon" href="https://jacksonspires.com/favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://jacksonspires.com/nuclear/">
-<meta property="og:title" content="Nuclear Tracker">
+<meta property="og:title" content="The Nuclear Ledger">
 <meta property="og:description" content="99 reactor companies, their designs and their deals, each with a public source.">
 <meta property="og:image" content="https://jacksonspires.com/nuclear.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -79,7 +79,7 @@ input,select{font:inherit;font-size:16px;color:var(--ink);background:var(--bg);b
 <body>
 <header class="in">
 <nav aria-label="Main"><b><a href="https://jacksonspires.com/">Jackson Spires</a></b><a href="https://jacksonspires.com/#work">Selected Work</a></nav>
-<h1>Nuclear Tracker</h1>
+<h1>The Nuclear Ledger</h1>
 <p class="lead">Who is building reactors, what they are building, and which deals are real. Every entry links to a public source.</p>
 <div class="tabs" role="navigation" aria-label="Sections"><a href="#companies">Companies</a><a href="#reactors">Reactors</a><a href="#deals">Deals</a></div>
 </header>
@@ -99,7 +99,7 @@ input,select{font:inherit;font-size:16px;color:var(--ink);background:var(--bg);b
 <p class="count" id="dcount" role="status"></p><ul class="deals" id="deals"></ul>
 </div>
 <div id="profile" hidden></div>
-<section class="notes" aria-label="About this tracker">
+<section class="notes" aria-label="About this ledger">
 <div><h2>How Reactors Are Sorted</h2><dl><dt>Micro</dt><dd>Under 50 megawatts.</dd><dt>SMR</dt><dd>50 to under 500 megawatts.</dd><dt>Large</dt><dd>500 megawatts and up.</dd><dt>Legacy</dt><dd>Older designs no longer sold, many still running.</dd></dl><p style="clear:left;margin-top:8px">Each reactor gets one category, and a company shows every category its reactors fall into. The 50 megawatt line follows the US Department of Energy. Others draw it at 20. Heat-only designs count a third of their thermal output.</p></div>
 <div><h2>What Deal Stages Mean</h2><dl><dt>Exploring</dt><dd>A study, memorandum or agreement that isn't final.</dd><dt>Signed</dt><dd>A contract, investment or award is in place.</dd><dt>In review</dt><dd>A regulator or government is considering an application.</dd><dt>Permitted</dt><dd>The construction permit has been issued.</dd><dt>Under construction</dt><dd>Building has started.</dd></dl></div>
 <div><h2>Who Runs It</h2><p>Jackson Spires, who works at Last Energy. This is a personal project using public sources only. Last Energy appears in the directory like any other company, and its deals aren't listed.</p></div>
@@ -157,7 +157,7 @@ catsOf(c).forEach(k=>g.append(tag(k)));p.replaceChildren(link('#companies','← 
 rs.forEach(r=>{const d=el('div','card'),a=el('div'),t=el('p'),i=el('div');t.append(tag(r.cat));a.append(el('h3','',r.name),el('p','meta',r.tech),t);i.append(el('p','st',r.status));if(r.note)i.append(el('p','',r.note));const s=el('p','src');s.append(link(r.src.url,r.src.name));i.append(s);d.append(a,el('p','',size(r)),i);p.append(d)});
 p.append(el('h3','ph','Timeline'));
 const ev=[...X.milestones.filter(m=>m.company===c.id).map(m=>({date:m.date,kind:m.kind,text:m.text,src:[m.src]})),...ds.map(d=>({date:d.date,kind:'Deal',title:d.title,text:[d.mw?d.mw.toLocaleString('en-US')+' MW'+(d.mw_note?' ('+d.mw_note+')':'')+'.':'',d.summary].join(' ').trim(),src:d.sources,id:d.id}))].sort((a,b)=>b.date.localeCompare(a.date));
-if(!ev.length)return p.append(el('p','none',c.id==='lastenergy'?'Not listed, because the person who runs this tracker works here.':'Nothing logged yet.'));
+if(!ev.length)return p.append(el('p','none',c.id==='lastenergy'?'Not listed, because the person who runs this ledger works here.':'Nothing logged yet.'));
 ul.className='tl';ev.forEach(e=>{const li=el('li'),b=el('div'),s=el('p','src');if(e.title)b.append(el('p','t',e.title));b.append(el('p','',e.text));e.src.forEach(x=>s.append(link(x.url,x.name)));b.append(s);if(X.flows[e.id])b.append(link('#deal/'+e.id,'See how the money moves','more'));li.append(el('p','when',day(e.date)),el('p','k '+e.kind,e.kind),b);ul.append(li)});p.append(ul)}
 function flowPage(d){const f=X.flows[d.id],p=$('profile'),k=el('div','key'),k1=el('span'),k2=el('span');k1.append(el('i'),'Announced');k2.append(el('i','as'),'Assumed, based on how projects like this usually work');k.append(k1,k2);
 p.replaceChildren(link('#deals','← All deals','back'),el('h2','pname',d.title),el('p','pmeta',day(d.date)+' · '+d.type+' · '+d.reactor),el('p','lead',f.intro),k);
